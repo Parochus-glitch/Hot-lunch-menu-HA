@@ -1,0 +1,17 @@
+{
+  "config": {
+    "abort": {
+      "single_instance_allowed": "Only one Hot Lunch entry is supported."
+    },
+    "step": {
+      "user": {
+        "data": {
+          "url": "Lunch menu page URL",
+          "keywords": "PDF filename keywords (space-separated)"
+        },
+        "description": "Page that links the monthly lunch-menu PDF, e.g. https://example.org/lunch-menu",
+        "title": "Hot Lunch"
+      }
+    }
+  }
+}
